@@ -9,9 +9,9 @@ public class GenLayerSilurianHilly extends GenLayer
 {
 
     public Biome SILURIAN_HILLS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_hills"));
-    public int SILURIAN_HILLS_ID =  Biome.getIdForBiome(SILURIAN_HILLS);
+    public final int SILURIAN_HILLS_ID =  Biome.getIdForBiome(SILURIAN_HILLS);
     public Biome SILURIAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_land"));
-    public int SILURIAN_LAND_ID =  Biome.getIdForBiome(SILURIAN_LAND);
+    public final int SILURIAN_LAND_ID =  Biome.getIdForBiome(SILURIAN_LAND);
 
     private final int HillsBiomes[] = new int[] {
             SILURIAN_LAND_ID,

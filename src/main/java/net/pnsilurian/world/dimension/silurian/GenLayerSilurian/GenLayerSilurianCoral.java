@@ -11,7 +11,7 @@ public class GenLayerSilurianCoral extends GenLayer
 {
 
     public Biome SILURIAN_CORAL = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_coral"));
-    public int SILURIAN_CORAL_ID =  Biome.getIdForBiome(SILURIAN_CORAL);
+    public final int SILURIAN_CORAL_ID =  Biome.getIdForBiome(SILURIAN_CORAL);
 
     public GenLayerSilurianCoral(long seed, GenLayer genLayer)
     {

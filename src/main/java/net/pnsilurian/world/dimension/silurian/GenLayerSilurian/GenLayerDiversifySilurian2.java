@@ -10,11 +10,11 @@ import net.pnsilurian.world.biome.silurian.BiomeSilurianLand;
 public class GenLayerDiversifySilurian2 extends GenLayer {
 
     public Biome SILURIAN_SAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sands"));
-    public int SILURIAN_SAND_ID = Biome.getIdForBiome(SILURIAN_SAND);
+    public final int SILURIAN_SAND_ID = Biome.getIdForBiome(SILURIAN_SAND);
     public Biome SILURIAN_BARREN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_land"));
-    public int SILURIAN_BARREN_ID = Biome.getIdForBiome(SILURIAN_BARREN);
+    public final int SILURIAN_BARREN_ID = Biome.getIdForBiome(SILURIAN_BARREN);
     public Biome SILURIAN_COOKSONIA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_cooksonia"));
-    public int SILURIAN_COOKSONIA_ID = Biome.getIdForBiome(SILURIAN_COOKSONIA);
+    public final int SILURIAN_COOKSONIA_ID = Biome.getIdForBiome(SILURIAN_COOKSONIA);
 
 
     private final int SilurianLandBiomes[] = new int[] {

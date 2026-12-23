@@ -10,7 +10,7 @@ public class GenLayerSilurianLushPatchCoast extends GenLayer
 {
 
     public Biome SILURIAN_LUSH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_lush_patch"));
-    public int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
+    public final int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
 
     public GenLayerSilurianLushPatchCoast(long seed, GenLayer genLayer)
     {

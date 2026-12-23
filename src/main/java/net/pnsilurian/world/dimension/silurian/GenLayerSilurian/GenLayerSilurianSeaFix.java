@@ -12,9 +12,9 @@ public class GenLayerSilurianSeaFix extends GenLayer
 {
 
     public Biome SILURIAN_OCEAN_SHORE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_shore"));
-    public int SILURIAN_OCEAN_SHORE_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHORE);
+    public final int SILURIAN_OCEAN_SHORE_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHORE);
     public Biome SILURIAN_OCEAN_SHORE_HELPER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_shore_helper"));
-    public int SILURIAN_OCEAN_SHORE_HELPER_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHORE_HELPER);
+    public final int SILURIAN_OCEAN_SHORE_HELPER_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHORE_HELPER);
 
     public GenLayerSilurianSeaFix(long seed, GenLayer genLayer)
     {

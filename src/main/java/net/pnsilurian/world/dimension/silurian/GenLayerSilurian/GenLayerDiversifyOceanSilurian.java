@@ -11,13 +11,13 @@ import net.pnsilurian.world.biome.silurian.BiomeSilurianSeaShoreHelper;
 public class GenLayerDiversifyOceanSilurian extends GenLayer {
 
     public Biome SILURIAN_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_shore"));
-    public int SILURIAN_OCEAN_ID =  Biome.getIdForBiome(SILURIAN_OCEAN);
+    public final int SILURIAN_OCEAN_ID =  Biome.getIdForBiome(SILURIAN_OCEAN);
     public Biome SILURIAN_OCEAN_HELPER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_shore_helper"));
-    public int SILURIAN_OCEAN_HELPER_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_HELPER);
+    public final int SILURIAN_OCEAN_HELPER_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_HELPER);
     public Biome SILURIAN_REEF = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_reef"));
-    public int SILURIAN_REEF_ID =  Biome.getIdForBiome(SILURIAN_REEF);
+    public final int SILURIAN_REEF_ID =  Biome.getIdForBiome(SILURIAN_REEF);
     public Biome SILURIAN_GARDEN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_garden"));
-    public int SILURIAN_GARDEN_ID =  Biome.getIdForBiome(SILURIAN_GARDEN);
+    public final int SILURIAN_GARDEN_ID =  Biome.getIdForBiome(SILURIAN_GARDEN);
 
     private final int SilurianSeaRockyBiomes[] = new int[] {
             SILURIAN_OCEAN_ID,

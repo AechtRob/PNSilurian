@@ -15,35 +15,35 @@ public class GenLayerSilurianRiverMix extends GenLayer
 
     //Creeks to use:
     public Biome SILURIAN_CREEK_COAST = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_creek_coastal"));
-    public int SILURIAN_CREEK_COAST_ID = Biome.getIdForBiome(SILURIAN_CREEK_COAST);
+    public final int SILURIAN_CREEK_COAST_ID = Biome.getIdForBiome(SILURIAN_CREEK_COAST);
     public Biome SILURIAN_CREEK_LAGOON = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_lagoon"));
-    public int SILURIAN_CREEK_LAGOON_ID =  Biome.getIdForBiome(SILURIAN_CREEK_LAGOON);
+    public final int SILURIAN_CREEK_LAGOON_ID =  Biome.getIdForBiome(SILURIAN_CREEK_LAGOON);
     public Biome SILURIAN_CREEK = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_creek"));
-    public int SILURIAN_CREEK_ID =  Biome.getIdForBiome(SILURIAN_CREEK);
+    public final int SILURIAN_CREEK_ID =  Biome.getIdForBiome(SILURIAN_CREEK);
     public Biome SILURIAN_CREEK_COOKSONIA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_creek_cooksonia"));
-    public int SILURIAN_CREEK_COOKSONIA_ID =  Biome.getIdForBiome(SILURIAN_CREEK_COOKSONIA);
+    public final int SILURIAN_CREEK_COOKSONIA_ID =  Biome.getIdForBiome(SILURIAN_CREEK_COOKSONIA);
     public Biome SILURIAN_CREEK_SWAMP = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_creek_silty_swamp"));
-    public int SILURIAN_CREEK_SWAMP_ID =  Biome.getIdForBiome(SILURIAN_CREEK_SWAMP);
+    public final int SILURIAN_CREEK_SWAMP_ID =  Biome.getIdForBiome(SILURIAN_CREEK_SWAMP);
     public Biome SILURIAN_CREEK_SANDS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_creek_sands"));
-    public int SILURIAN_CREEK_SANDS_ID =  Biome.getIdForBiome(SILURIAN_CREEK_SANDS);
+    public final int SILURIAN_CREEK_SANDS_ID =  Biome.getIdForBiome(SILURIAN_CREEK_SANDS);
 
     //Biomes to exclude for rivers:
     public Biome SILURIAN_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea"));
-    public int SILURIAN_OCEAN_ID =  Biome.getIdForBiome(SILURIAN_OCEAN);
+    public final int SILURIAN_OCEAN_ID =  Biome.getIdForBiome(SILURIAN_OCEAN);
     public Biome SILURIAN_OCEAN_SAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_sandy"));
-    public int SILURIAN_OCEAN_SAND_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SAND);
+    public final int SILURIAN_OCEAN_SAND_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SAND);
     public Biome SILURIAN_OCEAN_SHORE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_shore"));
-    public int SILURIAN_OCEAN_SHORE_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHORE);
+    public final int SILURIAN_OCEAN_SHORE_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHORE);
     public Biome SILURIAN_OCEAN_SHORE_HELPER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_shore_helper"));
-    public int SILURIAN_OCEAN_SHORE_HELPER_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHORE_HELPER);
+    public final int SILURIAN_OCEAN_SHORE_HELPER_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHORE_HELPER);
     public Biome SILURIAN_CORAL = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_coral"));
-    public int SILURIAN_CORAL_ID =  Biome.getIdForBiome(SILURIAN_CORAL);
+    public final int SILURIAN_CORAL_ID =  Biome.getIdForBiome(SILURIAN_CORAL);
     public Biome SILURIAN_REEF = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_reef"));
-    public int SILURIAN_REEF_ID =  Biome.getIdForBiome(SILURIAN_REEF);
+    public final int SILURIAN_REEF_ID =  Biome.getIdForBiome(SILURIAN_REEF);
     public Biome SILURIAN_CRINOID = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_garden"));
-    public int SILURIAN_CRINOID_ID =  Biome.getIdForBiome(SILURIAN_CRINOID);
+    public final int SILURIAN_CRINOID_ID =  Biome.getIdForBiome(SILURIAN_CRINOID);
     public Biome SILURIAN_LUSH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_lush_patch"));
-    public int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
+    public final int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
 
     public GenLayerSilurianRiverMix(long p_i2129_1_, GenLayer p_i2129_3_, GenLayer p_i2129_4_)
     {

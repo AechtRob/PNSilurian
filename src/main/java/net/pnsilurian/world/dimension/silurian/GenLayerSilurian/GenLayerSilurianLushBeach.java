@@ -10,19 +10,19 @@ public class GenLayerSilurianLushBeach extends GenLayer
 {
 
     public Biome SILURIAN_OCEAN_SHALLOW = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_shore"));
-    public int SILURIAN_OCEAN_SHALLOW_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHALLOW);
+    public final int SILURIAN_OCEAN_SHALLOW_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHALLOW);
     public Biome SILURIAN_OCEAN_SHALLOW_HELPER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_shore_helper"));
-    public int SILURIAN_OCEAN_SHALLOW_HELPER_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHALLOW_HELPER);
+    public final int SILURIAN_OCEAN_SHALLOW_HELPER_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SHALLOW_HELPER);
     public Biome SILURIAN_OCEAN_SANDY = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea_sandy"));
-    public int SILURIAN_OCEAN_SANDY_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SANDY);
+    public final int SILURIAN_OCEAN_SANDY_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_SANDY);
     public Biome SILURIAN_OCEAN_ROCKY = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_sea"));
-    public int SILURIAN_SILURIAN_OCEAN_ROCKY_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_ROCKY);
+    public final int SILURIAN_SILURIAN_OCEAN_ROCKY_ID =  Biome.getIdForBiome(SILURIAN_OCEAN_ROCKY);
 
     public Biome SILURIAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_land"));
-    public int SILURIAN_LAND_ID =  Biome.getIdForBiome(SILURIAN_LAND);
+    public final int SILURIAN_LAND_ID =  Biome.getIdForBiome(SILURIAN_LAND);
 
     public Biome SILURIAN_LUSH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:lush_patch"));
-    public int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
+    public final int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
 
     private final int LandBiomes[] = new int[] {
             SILURIAN_LAND_ID,

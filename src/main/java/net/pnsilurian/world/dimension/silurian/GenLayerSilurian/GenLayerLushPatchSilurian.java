@@ -12,13 +12,13 @@ import net.pnsilurian.world.biome.silurian.BiomeSilurianLand;
 public class GenLayerLushPatchSilurian extends GenLayer {
 
     public Biome SILURIAN_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_land"));
-    public int SILURIAN_LAND_ID =  Biome.getIdForBiome(SILURIAN_LAND);
+    public final int SILURIAN_LAND_ID =  Biome.getIdForBiome(SILURIAN_LAND);
     public Biome SILURIAN_LUSH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_lush_patch"));
-    public int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
+    public final int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
     public Biome SILURIAN_BEACH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_beach"));
-    public int SILURIAN_BEACH_ID =  Biome.getIdForBiome(SILURIAN_BEACH);
+    public final int SILURIAN_BEACH_ID =  Biome.getIdForBiome(SILURIAN_BEACH);
     public Biome SILURIAN_LAGOON = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_lagoon"));
-    public int SILURIAN_LAGOON_ID =  Biome.getIdForBiome(SILURIAN_LAGOON);
+    public final int SILURIAN_LAGOON_ID =  Biome.getIdForBiome(SILURIAN_LAGOON);
 
     private final int LandBiomes[] = new int[] {
             SILURIAN_LAND_ID,

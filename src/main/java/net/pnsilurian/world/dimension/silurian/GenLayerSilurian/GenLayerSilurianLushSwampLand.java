@@ -13,7 +13,7 @@ public class GenLayerSilurianLushSwampLand extends GenLayer
 {
 
     public Biome SILURIAN_LUSH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:silurian_silty_swamp"));
-    public int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
+    public final int SILURIAN_LUSH_ID =  Biome.getIdForBiome(SILURIAN_LUSH);
 
     public GenLayerSilurianLushSwampLand(long seed, GenLayer genLayer)
     {
